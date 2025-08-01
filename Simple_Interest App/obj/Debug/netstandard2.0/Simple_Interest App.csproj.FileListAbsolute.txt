@@ -1,0 +1,15 @@
+D:\Xamarin\Simple_Interest App\Simple_Interest App\bin\Debug\netstandard2.0\Simple_Interest App.deps.json
+D:\Xamarin\Simple_Interest App\Simple_Interest App\bin\Debug\netstandard2.0\Simple_Interest App.dll
+D:\Xamarin\Simple_Interest App\Simple_Interest App\bin\Debug\netstandard2.0\ref\Simple_Interest App.dll
+D:\Xamarin\Simple_Interest App\Simple_Interest App\bin\Debug\netstandard2.0\Simple_Interest App.pdb
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.csproj.AssemblyReference.cache
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.GeneratedMSBuildEditorConfig.editorconfig
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\App.xaml.g.cs
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.AssemblyInfoInputs.cache
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.AssemblyInfo.cs
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.csproj.CoreCompileInputs.cache
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\XamlC.stamp
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.dll
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\refint\Simple_Interest App.dll
+D:\Xamarin\Simple_Interest App\Simple_Interest App\obj\Debug\netstandard2.0\Simple_Interest App.pdb

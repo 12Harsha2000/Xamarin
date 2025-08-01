@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SimpleInterestApp.MainPage">
+
+    <StackLayout Padding="20">
+        <!-- Principal Amount Input -->
+        <Label Text="Principal Amount (P):" />
+        <Entry x:Name="PrincipalEntry" Keyboard="Numeric" Placeholder="Enter principal amount" />
+
+        <!-- Rate of Interest Input -->
+        <Label Text="Rate of Interest (R):" />
+        <Entry x:Name="RateEntry" Keyboard="Numeric" Placeholder="Enter rate of interest" />
+
+        <!-- Time Period Input -->
+        <Label Text="Time Period (T):" />
+        <Entry x:Name="TimeEntry" Keyboard="Numeric" Placeholder="Enter time period" />
+
+        <!-- Calculate Button -->
+        <Button Text="Calculate Simple Interest" Clicked="OnCalculateClicked" />
+
+        <!-- Result Display -->
+        <Label x:Name="ResultLabel" Text="Simple Interest: " FontSize="Large" />
+    </StackLayout>
+</ContentPage>
